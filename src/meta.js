@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Gulti say and look like
 const BIG = { g: '100', w: '10', i: '5', s: '20', b: 'POW' }, SUB = { g: 'চোরছানা', w: 'কাঠ', i: 'বরফ', s: 'পাথর', b: 'গুলতি' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'gulti', motif: 'autumn', start: 'গুলতি টানো', line: 'নিশানা ঠিক করো, টাওয়ার গুঁড়িয়ে দাও', vars: { hot: '#ff4d2a', ink: '#ffffff', r: '12px', skew: '-6deg', track: '.02em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffb27a', glow: [1, 0.4, 0.15], core: [1, 0.85, 0.6] },
   key: 'gulti', tag: 'GULTI', top: 'SLING · SMASH', piece: 'পাখি',
   showcase: [['g', 'g'], ['o', 'w'], ['b', 'i'], ['k', 's'], ['r', 'b'], ['g', 'g'], ['y', 'b'], ['o', 'w'], ['b', 'i'], ['x', 'back']],
   toss: [['g', 'g'], ['o', 'w'], ['b', 'i'], ['k', 's'], ['r', 'b'], ['y', 'g'], ['p', 'b'], ['o', 'w']],
